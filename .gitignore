@@ -1,0 +1,7 @@
+adapter/best_adapter/adapter_model.safetensors
+rag/chunks.jsonl
+rag/tfidf.npz
+rag/dense_embeddings.npy
+HF_README.md
+__pycache__/
+*.pyc
